@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.vmap.gz binary
+*.exr binary
+*.tga binary
+*.png binary
+*.svg text eol=lf
+*.vtex text eol=lf
+*.vmat text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.xml text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.sha256 text eol=lf

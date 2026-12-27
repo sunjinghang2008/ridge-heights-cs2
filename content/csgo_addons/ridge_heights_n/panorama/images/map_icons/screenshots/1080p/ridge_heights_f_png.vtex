@@ -1,0 +1,27 @@
+<!-- dmx encoding keyvalues2_noids 1 format vtex 1 -->
+"CDmeVtex"
+{
+  "m_inputTextureArray" "element_array"
+  [
+    "CDmeInputTexture"
+    {
+      "m_fileName" "string" "panorama/images/map_icons/screenshots/1080p/ridge_heights_f.png"
+      "m_name" "string" "DaySky"
+      "m_colorSpace" "string" "linear"
+      "m_typeString" "string" "2D"
+    }
+  ]
+  "m_outputTypeString" "string" "2D"
+  "m_outputFormat" "string" "BC7"
+  "m_bNoLod" "bool" "0"
+  "m_textureOutputChannelArray" "element_array"
+  [
+    "CDmeTextureOutputChannel"
+    {
+      "m_inputTextureArray" "string_array" [ "DaySky" ]
+      "m_srcChannels" "string" "rgba"
+      "m_dstChannels" "string" "rgba"
+      "m_outputColorSpace" "string" "linear"
+    }
+  ]
+}

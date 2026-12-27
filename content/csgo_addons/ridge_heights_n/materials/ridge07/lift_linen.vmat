@@ -1,0 +1,14 @@
+Layer0
+{
+    shader "csgo_complex.vfx"
+    TextureColor "[0.76 0.78 0.74 1.0]"
+    TextureNormal "[0.50 0.50 1.0 0.0]"
+    TextureAmbientOcclusion "[1.0 1.0 1.0 0.0]"
+    TextureMetalness "[0.04 0.04 0.04 0.0]"
+    TextureRoughness "[0.47 0.47 0.47 0.0]"
+    g_flModelTintAmount "0.0"
+    SystemAttributes
+    {
+        PhysicsSurfaceProperties "metal"
+    }
+}

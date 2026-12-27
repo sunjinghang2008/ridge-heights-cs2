@@ -1,0 +1,31 @@
+<!-- dmx encoding keyvalues2_noids 1 format vtex 1 -->
+"CDmeVtex"
+{
+  "m_inputTextureArray" "element_array"
+  [
+    "CDmeInputTexture"
+    {
+      "m_fileName" "string" "materials/ridge07/canopy.exr"
+      "m_name" "string" "DaySky"
+      "m_colorSpace" "string" "linear"
+      "m_typeString" "string" "CUBE"
+    }
+  ]
+  "m_outputTypeString" "string" "CUBEARRAY"
+  "m_outputFormat" "string" "BC6H"
+  "m_bNoLod" "bool" "0"
+  "m_textureOutputChannelArray" "element_array"
+  [
+    "CDmeTextureOutputChannel"
+    {
+      "m_inputTextureArray" "string_array" [ "DaySky" ]
+      "m_srcChannels" "string" "rgba"
+      "m_dstChannels" "string" "rgba"
+      "m_mipAlgorithm" "CDmeImageProcessor"
+      {
+        "m_algorithm" "string" "Box"
+      }
+      "m_outputColorSpace" "string" "linear"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Layer0
+{
+    shader "csgo_complex.vfx"
+    TextureColor "materials/ridge05/turf.tga"
+    TextureNormal "materials/ridge05/turf_n.tga"
+    TextureAmbientOcclusion "[1.00 1.00 1.00 0.0]"
+    TextureMetalness "[0.0 0.0 0.0 0.0]"
+    TextureRoughness "[0.86 0.86 0.86 0.0]"
+    g_flModelTintAmount "1.0"
+    SystemAttributes
+    {
+        PhysicsSurfaceProperties "grass"
+    }
+}

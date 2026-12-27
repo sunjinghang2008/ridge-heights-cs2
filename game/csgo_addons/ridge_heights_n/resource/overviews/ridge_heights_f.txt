@@ -1,0 +1,9 @@
+"ridge_heights_f"
+{
+    "material" "overviews/ridge_heights_f_radar"
+    "pos_x" "-5502"
+    "pos_y" "5502"
+    "scale" "10.74609375"
+    "rotate" "0"
+    "zoom" "1.0"
+}

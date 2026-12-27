@@ -1,0 +1,7 @@
+Layer0
+{
+    shader "sky.vfx"
+    SkyTexture "materials/ridge07/blue.exr"
+
+    g_flBrightness "1.0"
+}

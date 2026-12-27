@@ -1,0 +1,19 @@
+<root>
+  <styles>
+    <include src="file://{resources}/styles/custom_game/ridge_echo.css" />
+  </styles>
+  <Panel class="ReturnLayer">
+    <Panel id="Notice" hittest="false">
+      <Panel id="Badge" hittest="false">
+        <Panel class="BadgeTrace" hittest="false" />
+        <Panel class="BadgeTick Short" hittest="false" />
+        <Panel class="BadgeTick Long" hittest="false" />
+      </Panel>
+      <Label id="Item" text="{s:prop}" hittest="false" />
+      <Panel class="Rule" hittest="false" />
+      <Label class="Phase Recalling" text="正在收回" hittest="false" />
+      <Label class="Phase Done" text="已归还" hittest="false" />
+      <Label class="Phase Delay" text="等待空位" hittest="false" />
+    </Panel>
+  </Panel>
+</root>
