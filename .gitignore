@@ -32,3 +32,18 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Build outputs and private reference material
+/model/build/
+/model/**/*.blend[0-9]*
+/model/*.blend
+/model/*.glb
+/model/*.html
+/model/*.png
+/model/*.jpg
+/model/*.jpeg
+/model/*.webp
+/model/*.mp4
+/model/*.mov
+/model/*.ttf
+/model/*.ttc

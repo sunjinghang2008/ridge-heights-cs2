@@ -1,4 +1,4 @@
-// Ridge Heights 0.8N. Local, single-player gallery only.
+// 红岭中学 · v0.8N. Local, single-player gallery only.
 // Native buy UI handles pricing, available loadout, swaps and transaction rules.
 // No live ammunition or damage. The six buy-menu utilities keep their own CS2 effects. Do not remap any keys.
 import { Instance, Entities, CSGrenadeType, Console, GameRules, CSInputs, CSGearSlot, CSLoadoutSlot, CSWeaponType, CSMoveType } from "cs_script/point_script";

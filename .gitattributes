@@ -14,3 +14,6 @@
 *.py text eol=lf
 *.md text eol=lf
 *.sha256 text eol=lf
+*.blend binary
+*.jpg binary
+*.json text eol=lf

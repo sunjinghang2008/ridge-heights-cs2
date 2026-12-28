@@ -1,0 +1,32 @@
+# Paired landings have recessed glazing and a continuous reveal, flush with the deck.
+jade=solid('45  孔雀青氟碳铝板','346965',.39,.36,coat=.14)
+clay=solid('46  铁红窑变陶板','ac4935',.59,stain=(2.7,'833024'),bump=(61,.2,.006))
+brass=solid('47  浅金拉丝铜','d7a45a',.31,.64)
+gilt=solid('48  铜金背光字','ffdb91',.28,.45,emit=('ffd589',1.36,.125))
+flooring=solid('49  米灰防滑砖','d7cec0',.61,bump=(61,.23,.008),stain=(8,'b6aea5'))
+tilejoint=solid('50  水泥勾缝','867c73',.66)
+teal=solid('51  深青竖杆','39565c',.33,.48)
+pilot=solid('52  栏底灯带','fff2da',.33,emit=('ffce89',4.1,.04))
+tread=solid('53  楼梯踏步面','d1c8b8',.68,bump=(68,.3,.014))
+def jamb(st,w,m,f,k,z,t,a,b,low,high):
+    F=extr(f,st);G=extr(f,m)
+    for u,v in [(low,a),(b,high)]:
+        F(u,u+.43,z+.24,t-.35,.025,.44,por)
+        F(v-.43,v,z+.24,t-.35,.025,.44,por)
+        F(u+.42,v-.42,z+.24,z+.84,.08,.33,por)
+        F(u+.42,v-.42,t-.78,t-.34,.08,.33,por)
+        n=max(2,round((v-u-1)*1.29))
+        sashbay(w,f,u+.43,v-.43,z+.84,t-.78,.28,n,'clear',[1,2] if k==5 else [])
+    for u in [a-.14,b]:F(u,u+.14,z+.292,t-.34,.02,2.46,bright)
+    F(a,b,z+.208,z+.33,-.046,2.54,flooring)
+    F(a,b,t-.574,t-.32,.04,2.51,under)
+    F(a,b,z+.325,t-.54,2.38,.17,deep)
+    head=min(z+3.04,t-.62)
+    F(a,b,head,t-.35,.065,.48,jade if f=='qW' else ink)
+    G(a,b,head+.035,head+.072,.047,.05,brass)
+    G(a+.16,b-.16,head-.035,head,.57,.11,down)
+    sashbay(w,f,a+.06,b-.06,z+.351,head,2.19,6 if b-a>4.5 else 4,'clear',[1,2,3],'white')
+    for u in [(a+b)*.5-.07,(a+b)*.5+.07]:
+        G(u-.016,u+.016,z+1.21,z+1.84,2.08,.053,rail)
+    lamp('廊口柔光 '+str(k),W(*P(f,(a+b)*.5,.86,head-.14)),85,'ffe3b5','AREA',(2.2,.6),W(*P(f,(a+b)*.5,1.2,z)))
+reslight=[solid('58  暖调窗灯 '+str(i),'34586a',.24,.22,emit=('ffd3a0',v,.023),coat=.39) for i,v in enumerate([.96,1.52,.64])]

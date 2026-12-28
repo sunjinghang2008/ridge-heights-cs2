@@ -1,14 +1,27 @@
-# 岭上课间 · Ridge Heights
+# 红岭中学
 
-一座可以慢慢逛的虚构校园。沿着跑道看台走一圈，坐电梯到高处看看连廊和山景，也可以切换飞行视角检查建筑、树木和日照。
+以红岭中学高中部的建筑外观为参考，制作虚构校园的三维模型和 CS2 单人漫游。个人非官方项目，与学校无隶属关系。
 
-**CS2 本地单人地图** · **v0.8N** · [English](docs/README.en.md) · [构建与编辑](docs/BUILD.md) · [参与开发](CONTRIBUTING.md) · [反馈问题](https://github.com/sunjinghang2008/ridge-heights-cs2/issues/new/choose)
+[打开模型说明](model/README.md) · [下载 Blender 工程](model/scene/红岭中学-v0.15.blend) · [CS2 构建指南](docs/BUILD.md) · [参与开发](CONTRIBUTING.md) · [反馈问题](https://github.com/sunjinghang2008/hongling-middle-school-cs2/issues/new/choose) · [English](docs/README.en.md)
 
-![项目美术预览，跑道、看台、连廊和山景](content/csgo_addons/ridge_heights_n/panorama/images/map_icons/screenshots/1080p/ridge_heights_f.png)
+![红岭中学外观模型，沿跑道望向看台和红白宿舍](docs/images/stands.jpg)
 
-*项目美术预览。游戏内的光照和材质会随本机渲染设置变化。*
+| 版本 | 当前内容 | 怎么看 |
+| --- | --- | --- |
+| **v0.15 建筑外观** | 博学楼、栖梧阁、四条连廊、宿舍食堂、艺体中心和看台 | 下载上面的工程，用 Blender 4.5 LTS 打开。可以直接按 F12 渲染 |
+| **v0.8N 本机漫游** | CS2 单人地图、三部电梯、自由飞行和道具反馈 | 参照下方指引构建。v0.15 的建筑尚未导入此地图 |
 
-## 先体验什么
+## v0.15 建筑外观
+
+| 艺体中心外梯与石笼墙 | 主席台校徽与前沿栏杆 |
+| --- | --- |
+| ![外梯、球场和石笼墙](docs/images/arts.jpg) | ![息屏和主席台栏杆](docs/images/stage.jpg) |
+| **博学楼与栖梧阁** | **红白墙砖和晾台** |
+| ![双楼及四条连廊](docs/images/towers.jpg) | ![宿舍栏杆与空调机位](docs/images/dorm.jpg) |
+
+上图均为模型渲染。工程含 24 台相机和四种光照。建筑尺寸、间距与机位按照片估计，场景没有实测数据或完整室内。校徽上方屏幕保持关闭。横幅只录入实拍上可以辨认的字，缺字留空。更多图见[模型图集和参考来源](model/README.md)。
+
+## v0.8N 本机漫游
 
 - **步行和电梯**　两部电梯服务 17 层，一部服务 13 层。靠近呼梯按钮按 E，在轿厢内对准楼层按钮按 E。
 - **自由飞行**　按 Shift + R 切换。飞行时不会触发呼梯或挡门，退出时会寻找可站立的位置。
@@ -35,6 +48,7 @@ python tools/build.py --cs2-root "$CS2" --play
 地图还原工具只用 Python 标准库。两组游戏脚本测试使用 Node.js 内置模块，不需要账号或第三方包。
 
 ```shell
+python tests/model_test.py
 python tests/source_test.py
 node tests/play_test.cjs
 node tests/lift_test.cjs
@@ -42,12 +56,13 @@ node tests/lift_test.cjs
 
 | 想改的内容 | 从这里开始 |
 | --- | --- |
-| 建筑、空间、灯光 | [Hammer 源图](content/csgo_addons/ridge_heights_n/maps) 和 [还原方法](docs/BUILD.md#编辑地图) |
+| 独立建筑模型、外观和文字 | [建模源码](model/) 和 [文字清单](model/inscriptions.json) |
+| CS2 建筑、空间、灯光 | [Hammer 源图](content/csgo_addons/ridge_heights_n/maps) 和 [还原方法](docs/BUILD.md#编辑地图) |
 | 玻璃、植被、天空和反射 | [材料与纹理](content/csgo_addons/ridge_heights_n/materials) |
 | 出生、装备与道具归还 | [ridge_walk.js](content/csgo_addons/ridge_heights_n/maps/scripts/ridge_walk.js) |
 | 电梯、门和楼层 | [ridge_lift.js](content/csgo_addons/ridge_heights_n/maps/scripts/ridge_lift.js) |
 | 归还提示 | [界面布局](content/csgo_addons/ridge_heights_n/panorama/layout/custom_game/ridge_echo.xml) 和 [样式](content/csgo_addons/ridge_heights_n/panorama/styles/custom_game/ridge_echo.css) |
 
-欢迎提交 [Issue](https://github.com/sunjinghang2008/ridge-heights-cs2/issues) 或 [Pull Request](https://github.com/sunjinghang2008/ridge-heights-cs2/pulls)。可以从材质在不同光照下的表现、界面可读性、低配置表现和电梯边界条件入手。详情见 [贡献指南](CONTRIBUTING.md) 和 [版本记录](CHANGELOG.md)。
+欢迎提交 [Issue](https://github.com/sunjinghang2008/hongling-middle-school-cs2/issues) 或 [Pull Request](https://github.com/sunjinghang2008/hongling-middle-school-cs2/pulls)。可以从材质在不同光照下的表现、界面可读性、低配置表现和电梯边界条件入手。详情见 [贡献指南](CONTRIBUTING.md) 和 [版本记录](CHANGELOG.md)。
 
-校园为虚构场景。仓库提供可编辑源文件和构建工具，CS2 及其引擎资源由本机游戏提供。
+CS2 及其引擎资源由本机游戏提供。校名和校徽归相应权利人所有。个人素材和用于比照的实拍照片不随仓库提供。
